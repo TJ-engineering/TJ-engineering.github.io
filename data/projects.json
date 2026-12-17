@@ -159,6 +159,26 @@
 			}
 	  ]
     },
+	{
+      "id": "passage_navigator",
+      "title": "N1904 Passage Navigator",
+      "summary": "Interactive browser that lets you move through the Greek New Testament by following similarities between verses (uses tf-idf, word2vec, etc).",
+      "category": "Research tools",
+      "status": "active",
+      "tags": [
+        "Ancient Greek",
+        "tf-idf",
+        "word2vec"
+      ],
+      "featured": true,
+      "url": "https://tonyjurg.github.io/N1904-Passage-Navigator/",
+      "repository": "https://github.com/tonyjurg/N1904-Passage-Navigator",
+      "logo": {
+        "src": "https://raw.githubusercontent.com/tonyjurg/N1904-Passage-Navigator/main/docs/images/logo.png",
+        "alt": "Passage Navigator logo"
+        }
+	  ]
+    },
     {
       "id": "BHSaddons",
       "title": "BHSaddons",
