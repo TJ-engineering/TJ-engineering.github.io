@@ -176,7 +176,8 @@
       "logo": {
         "src": "https://raw.githubusercontent.com/tonyjurg/N1904-Passage-Navigator/main/docs/images/logo.png",
         "alt": "Passage Navigator logo"
-        }
+        },
+      "resources": []
 	  ]
     },
     {
